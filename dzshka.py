@@ -13,7 +13,7 @@ data = {10: 2, 2: 5, "123": 4, 18: 0, (67, 67): 15, 8: 4}  # nado neizmenyayemoy
 
 for key in data:  # try except stobi srazu oshibku ne vidovala
     try:
-        res = divider(key, data[key])
+        res = divider(key, data[key])  # key a ne kem
         result.append(res)
     except ValueError:
         print("Исключение: ValueError")
